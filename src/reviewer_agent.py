@@ -37,7 +37,7 @@ def review_code_chunk(file_path: str, diff_chunk: str, strictness: str = "medium
     """
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash_lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
